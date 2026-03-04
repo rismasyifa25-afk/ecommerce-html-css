@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+#total-container {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Keranjang Belanja</h1>
+        <table id="cart-table">
+            <thead>
+                <tr>
+                    <th>Nama Barang</th>
+                    <th>Harga</th>
+                    <th>Jumlah</th>
+                    <th>Total</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Barang akan ditambahkan disini -->
+            </tbody>
+        </table>
+        <div id="total-container">
+            <h3>Total: Rp <span id="total-price">0</span></h3>
+        </div>
+        <button onclick="addItem()">Tambah Barang</button>
+    </div>
+    
+    <script>
+        let totalPrice = 0;
+
+function addItem() {
+    const table = document.querySelector('#cart-table tbody');
+    
+    // Data barang yang akan ditambahkan
+    const itemName = prompt('Masukkan nama barang:');
+    const itemPrice = parseInt(prompt('Masukkan harga barang (Rp):'));
+    const itemQuantity = parseInt(prompt('Masukkan jumlah barang:'));
+    
+    // Menghitung total harga untuk barang tersebut
+    const itemTotal = itemPrice * itemQuantity;
+    
+    // Menambahkan baris baru di tabel
+    const newRow = document.createElement('tr');
+    newRow.innerHTML = `
+        <td>${itemName}</td>
+        <td>Rp ${itemPrice}</td>
+        <td>${itemQuantity}</td>
+        <td>Rp ${itemTotal}</td>
+        <td><button onclick="removeItem(this, ${itemTotal})">Hapus</button></td>
+    `;
+    
+    // Menambahkan row ke tabel
+    table.appendChild(newRow);
+    
+    // Update total harga
+    totalPrice += itemTotal;
+    document.getElementById('total-price').textContent = totalPrice;
+}
+
+function removeItem(button, itemTotal) {
+    // Menghapus row yang terkait dengan tombol
+    const row = button.parentElement.parentElement;
+    row.remove();
+    
+    // Update total harga setelah menghapus barang
+    totalPrice -= itemTotal;
+    document.getElementById('total-price').textContent = totalPrice;
+}
+
+    </script>
+</body>
+</html>

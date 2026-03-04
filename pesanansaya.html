@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesanan Saya - E-commerce</title>
+    <link rel="stylesheet" href="pesanansaya.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navdiv">
+            <div class="logo"><a href="#">Swiftbuy</a></div>
+            <ul>
+                <li><a href="tampilan.html">Home</a></li>
+                <li><a href="product.html">Product</a></li>
+                <li><a href="keranjang.html">keranjang</a></li>
+                <li><a href="pesanansaya.html">Pesanan saya</a></li>
+                <li><a href="tokosaya.html">Toko saya</a></li>
+                <li><a href="kurirlogin.html">Kurir login</a></li>
+                <button><a href="akun.html">account</a></button>
+                <button><a href="login.html">logout</a></button>
+                <span></span>
+            </ul>
+        </div>
+    </nav>
+</p>
+    <div class="container">
+        <h1>Pesanan Saya</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID Pesanan</th>
+                    <th>Nama barang</th>
+                    <th>Tanggal Pemesanan</th>
+                    <th>Total Harga</th>
+                    <th>Status</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#001</td>
+                    <td>hoodie</td>
+                    <td>01 Januari 2023</td>
+                    <td>Rp 250.000</td>
+                    <td><span class="status pending">Dalam Pengiriman</span></td>
+                    <td><a href="#" class="track-button">konfirmasi pesanan sudah datang</a></td>
+                </tr>
+                <tr>
+                    <td>#002</td>
+                    <td>jam</td>
+                    <td>15 Januari 2023</td>
+                    <td>Rp 450.000</td>
+                    <td><span class="status shipped">Dikirim</span></td>
+                    <td><a href="#" class="track-button">Konfirmasi pesanan sudah datang</a></td>
+                </tr>
+                <tr>
+                    <td>#003</td>
+                    <td>dompet</td>
+                    <td>20 Januari 2023</td>
+                    <td>Rp 150.000</td>
+                    <td><span class="status completed">Selesai</span></td>
+                    <td><a href="#" class="track-button disabled">Tidak Tersedia</a></td>
+                </tr>
+                <tr>
+                    <td>#004</td>
+                    <td>kaos</td>
+                    <td>25 Januari 2023</td>
+                    <td>Rp 300.000</td>
+                    <td><span class="status cancelled">Dibatalkan</span></td>
+                    <td><a href="#" class="track-button disabled">Tidak Tersedia</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

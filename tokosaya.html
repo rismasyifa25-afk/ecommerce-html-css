@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Toko - E-commerce</title>
+    <link rel="stylesheet" href="tokosaya.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    </style>
+    <body>
+    
+        </style>
+        <body>
+        <nav class="navbar">
+            <div class="navdiv">
+                <div class="logo"><a href="#">Swiftbuy</a></div>
+                <ul>
+                    <li><a href="tampilan.html">Home</a></li>
+                    <li><a href="product.html">Product</a></li>
+                    <li><a href="keranjang.html">keranjang</a></li>
+                    <li><a href="pesanansaya.html">Pesanan saya</a></li>
+                    <li><a href="tokosaya.html">Toko saya</a></li>
+                    <li><a href="kurirlogin.html">Kurir login</a></li>
+                    <button class="btn"><a href="akun.html">account</a></button>
+                    <button class="btn"><a href="login.html">logout</a></button>
+                   
+                </a>
+                </ul>
+            </div>
+        </nav>
+</p>
+
+            <div class="containerya">
+                <h1>Status Pesanan</h1>
+                <table>
+                    <tr>
+                        <th>ID Pesanan</th>
+                        <th>Nama Pelanggan</th>
+                        <th>Produk</th>
+                        <th>Nomor pelanggan</th>
+                        <th>Status</th>
+                    </tr>
+                    <tr>
+                        <td>#001</td>
+                        <td>John Doe</td>
+                        <td>Kemeja Pria</td>
+                        <th>+62132445667</th>
+                        <td> <input type="checkbox"> pesanan perlu dikirim</td>
+                    </tr>
+                    <tr>
+                        <td>#002</td>
+                        <td>Jane Smith</td>
+                        <td>Sepatu Wanita</td>
+                        <th>+62132445667</th>
+                        <td> <input type="checkbox"> konfirmasi pembayaran</td>
+                    </tr>
+                    <tr>
+                        <td>#003</td>
+                        <td>Ali Akbar</td>
+                        <td>Jam Tangan</td>
+                        <th>+62132445667</th>
+                        <td>Selesai</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="gallery">
+            </div>
+            <!DOCTYPE html>
+<html lang="id">
+<head>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+#total-container {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Tambah barang</h1>
+        <table id="cart-table">
+            <thead>
+                <tr>
+                    <th>Nama Barang</th>
+                    <th>Harga</th>
+                    <th>Jumlah</th>
+                    <th>Total</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Barang akan ditambahkan disini -->
+            </tbody>
+        </table>
+        <div id="total-container">
+            <h3>Total: Rp <span id="total-price">0</span></h3>
+        </div>
+        <button onclick="addItem()">Tambah Barang</button>
+    </div>
+    
+    <script>
+        let totalPrice = 0;
+
+function addItem() {
+    const table = document.querySelector('#cart-table tbody');
+    
+    // Data barang yang akan ditambahkan
+    const itemName = prompt('Masukkan nama barang:');
+    const itemPrice = parseInt(prompt('Masukkan harga barang (Rp):'));
+    const itemQuantity = parseInt(prompt('Masukkan jumlah barang:'));
+    
+    // Menghitung total harga untuk barang tersebut
+    const itemTotal = itemPrice * itemQuantity;
+    
+    // Menambahkan baris baru di tabel
+    const newRow = document.createElement('tr');
+    newRow.innerHTML = `
+        <td>${itemName}</td>
+        <td>Rp ${itemPrice}</td>
+        <td>${itemQuantity}</td>
+        <td>Rp ${itemTotal}</td>
+        <td><button onclick="removeItem(this, ${itemTotal})">Hapus</button></td>
+    `;
+    
+    // Menambahkan row ke tabel
+    table.appendChild(newRow);
+    
+    // Update total harga
+    totalPrice += itemTotal;
+    document.getElementById('total-price').textContent = totalPrice;
+}
+
+function removeItem(button, itemTotal) {
+    // Menghapus row yang terkait dengan tombol
+    const row = button.parentElement.parentElement;
+    row.remove();
+    
+    // Update total harga setelah menghapus barang
+    totalPrice -= itemTotal;
+    document.getElementById('total-price').textContent = totalPrice;
+}
+
+    </script>
+</body>
+</html>
+
+<!-- Dashboard Stats -->
+<section class="dashboard-stats">
+    <div class="stats-box">
+        <h3>Total Produk</h3>
+        <p>15</p>
+    </div>
+    <div class="stats-box">
+        <h3>Total Pesanan</h3>
+        <p>25</p>
+    </div>
+    <div class="stats-box">
+        <h3>Total Pendapatan</h3>
+        <p>Rp 2.500.000</p>
+    </div>
+</section>
+        </div>
+        <h2>product anda</h2>
+        <div class="content">
+            <img src="WhatsApp Image 2024-11-22 at 11.20.40.jpeg">
+            <h3>Hijab</h3>
+            <p>Hijab bella square murah premium</p>
+             <h6>"20.000"</h6>
+             <ul>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star"></i></li>
+                <li><i class="fa fa-star"></i></li>
+             </ul>
+             <button class="buy-2"><a href="#">buy now</a></button>
+        </div>
+        <div class="content">
+            <img src="WhatsApp Image 2024-11-22 at 11.20.41.jpeg">
+            <h3>Scrunchie</h3>
+            <p>ikat rambut aesthetic </p>
+             <h6>"10.000"</h6>
+             <ul>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star"></i></li>
+             </ul>
+             <button class="buy-3"><a href="#">buy now</a></button>
+        </div>
+        <div class="content">
+            <img src="3a89d847-7d39-443b-8956-d979dafcdcc2.jpg">
+            <h3>jam anti air</h3>
+            <p>jam anti air untuk cewe cowo</p>
+             <h6>"80.000"</h6>
+             <ul>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star"></i></li>
+             </ul>
+             <button class="buy-1"><a href="#">buy now</a></button>
+        </div>
+        <div class="content">
+            <img src="WhatsApp Image 2024-11-22 at 11.20.42 (1).jpeg">
+            <h3>Hoodie</h3>
+            <p>hoodie aesthetic cewe cowo</p>
+             <h6>"165.000"</h6>
+             <ul>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star"></i></li>
+             </ul>
+    <button class="buy-1"><a href="deskripsi.html">buy now</a></button>
+        </div>
+        </div>
+        </body>
+        </html>
+    

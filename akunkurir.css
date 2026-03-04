@@ -1,0 +1,75 @@
+.header{
+    background-color: rgb(218, 239, 252);
+    padding-top: 100px;
+    padding-bottom: 5px;
+    text-align:center;
+}
+.header i{
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 150px;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(218, 239, 252);
+    margin: 0;
+    padding: 0;
+}
+.account-container {
+    max-width: 1600px;
+    margin: 0;
+    padding: 20px;
+    background-color: rgb(218, 239, 252);
+    border-radius: 8px;
+    box-shadow: 0;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.account-actions {
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    background-color: #5b6fb3;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 48%;
+    margin-left: 350px;
+}
+
+button:hover {
+    background-color: #9896c5;
+}

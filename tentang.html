@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<style>
+  
+    table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+.button {
+    background-color: rgb(226, 219, 219);
+    margin-left: 65px;
+    border-radius: 20px;
+    padding: 10px;
+    width: 1200px;
+  }
+
+
+.button:hover {
+    color: white;
+    font-weight: bold;
+    background: #333;
+}
+
+</style>
+<body>
+    <form>
+        <fieldset>
+<legend>isi untuk pengirimanmu</legend>
+<p>
+</form>
+<label for>Nama:</label>
+<input type="text" id="fname" name="fname" value=""><br>
+</p>
+</form>
+<form action="/action_page.php">
+  <label for="fname">Isi detail produk (warna,ukuran,dll):</label>
+  <textarea name="message" rows="10" cols="30"></textarea><br>
+  </p>
+<form action="/action_page.php">
+    <label for>Nomor telepon:</label>
+    <input type="tel" id="fname" name="fname" value=""><br>
+</form>
+</p>
+<form action="/action_page.php">
+    <label for="fname">Provinsi,kota,kecamatan,kode pos:</label>
+    <textarea name="message" rows="10" cols="30"></textarea><br>
+    </p>
+</form>
+<form action="/action_page.php">
+    <label for>nama jalan,gedung,no. rumah:</label>
+<input type="text" id="fname" name="fname" value=""><br>
+</p>
+</form>
+<form action="/action_page.php">
+    <label for="cars">Metode pembayaran:</label>
+    <select id="cars" name="cars">
+      <option value="COD">COD</option>
+      <option value="COD cek dulu">COD cek dulu</option>
+      <option value="Transfer">Transfer</option>
+    </select>
+</form>
+</p>
+<form action="/action_page.">
+  <p>Detail lainnya:</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3951.2309691831065!2d112.66952081476681!3d-7.975064381713315!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd62866628675a5%3A0xe475311940a81d11!2sSMK%20Negeri%206%20Malang!5e0!3m2!1sid!2sid!4v1614734825134!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </fieldset>
+    </form>
+    <fieldset>
+    <legend>isi form ini jika anda memilih metode pembayaran transfer</legend>
+<p>
+<label for>Nama bank:</label>
+<input type="text" id="fname" name="fname" value=""><br>
+</p>
+</form>
+<form action="/action_page.php">
+    <label for>Nomor rekening:</label>
+    <input type="tel" id="fname" name="fname" value=""><br>
+    </form>
+  </p>
+    <label for>No telpon/email yang terdaftar dibank:</label>
+<input type="text" id="fname" name="fname" value=""><br>
+</p>
+<button class="button" onclick="alert('Kode verivikasi anda 098098878!!')">Kirim kode verivikasi anda</button>
+</p>
+<label for>Isi kode verifikasi anda disini:</label>
+<input type="text" id="fname" name="fname" value=""><br>
+</p>
+    </fieldset>
+</form>
+</p>
+    <h2>Rincian Pembayaran</h2>
+
+<table>
+  <tr>
+    <th>Keterangan</th>
+    <th>Jumlah</th>
+  </tr>
+  <tr>
+    <td>Subtotal untuk Produk</td>
+    <td>Rp165.000</td>
+  </tr>
+  <tr>
+    <td>Subtotal Pengiriman</td>
+    <td>Rp10.000</td>
+  </tr>
+  <tr>
+    <td>Biaya Layanan</td>
+    <td>Rp1.000</td>
+  </tr>
+  <tr>
+    <td>Biaya Penanganan</td>
+    <td>Rp2.280</td>
+  </tr>
+  <tr>
+    <td>Total Diskon Pengiriman</td>
+    <td>-Rp10.000</td>
+  </tr>
+  <tr>
+    <td>Voucher Diskon</td>
+    <td>-Rp1.000</td>
+  </tr>
+  <tr>
+    <td><b>Total Pembayaran</b></td>
+    <td><b>Rp167.280</b></td>
+  </tr>
+</table>
+</p>
+<button class="button"><a href="terimakasi.html">beli sekarang</a></button>
+
+</body>

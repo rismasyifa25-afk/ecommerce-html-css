@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<style>
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: rgb(221, 226, 241);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    color: #333;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.product-form {
+    margin-bottom: 30px;
+}
+
+.product-form label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+.product-form input, 
+.product-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.product-form button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.product-form button:hover {
+    background-color: #0056b3;
+}
+.containerya{
+    max-width: 900px;
+    margin: auto;
+    background: rgb(221, 226, 241);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);}
+    .button {
+    background-color: rgb(226, 219, 219);
+    margin-left: 180px;
+    border-radius: 20px;
+    padding: 10px;
+    width: 500px;
+  }
+
+
+.button:hover {
+    color: white;
+    font-weight: bold;
+    background: #333;
+}
+  
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+.btn {
+    background-color: rgb(226, 219, 219);
+    margin-left: 65px;
+    border-radius: 20px;
+    padding: 10px;
+    width: 1200px;
+  }
+
+
+.btn:hover {
+    color: white;
+    font-weight: bold;
+    background: #333;
+}
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+</style>
+<body>
+    <div class="containerya">
+        <h2>Isi untuk pengirimanmu</h2>
+        <form class="product-form">
+            <label for="product-name">Nama:</label>
+            <input type="text" id="product-name" placeholder="isi namamu" required>
+
+            <label for="product-description">Isi detail pproduk(warna,ukuran,dll):</label>
+            <textarea id="product-description" rows="4" placeholder="Masukkan detail produk" required></textarea>
+
+            <label for="product-name">Nomor telepon:</label>
+            <input type="text" id="product-name" placeholder="Masukkan nomor telepon" required>
+
+            <label for="product-description">Provinsi,kota,kecamatan,kode pos:</label>
+            <textarea id="product-description" rows="4" placeholder="Masukkan alamat" required></textarea>
+
+            <label for="product-price">Nama jalan,no gedung/rumah:</label>
+            <input type="name" id="product-name" placeholder="Masukkan jalan rumah" required>
+
+            <form action="/action_page.php">
+                <label for="cars">Metode pembayaran:</label>
+                <select id="cars" name="cars">
+                  <option value="COD">COD</option>
+                  <option value="COD cek dulu">COD cek dulu</option>
+                  <option value="Transfer">Transfer</option>
+                </select>
+            </form>
+        </form>
+    </p>
+
+            <label for="product-name">Detail lainnnya:</label>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3951.2309691831065!2d112.66952081476681!3d-7.975064381713315!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd62866628675a5%3A0xe475311940a81d11!2sSMK%20Negeri%206%20Malang!5e0!3m2!1sid!2sid!4v1614734825134!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </p>
+
+            <h3>Pilih Kurir</h3>
+            <select>
+                <option value="jne"> - Reguler (3-5 hari) - Rp 20.000</option>
+                <option value="jnt"> - Ekspres (1-2 hari) - Rp 30.000</option>
+                <option value="sicepat">- Same Day - Rp 50.000</option>
+            </select>
+        </div>
+    </div>
+        <br>
+<div class="container">
+    <h2>Isi form ini jika anda memilih pembayaran transfer</h2>
+    <form class="product-form">
+        <label for="product-name">Nama bank:</label>
+        <input type="text" id="product-name" placeholder="isi nama bank" required>
+
+        <label for="product-name">Nomor rekening:</label>
+        <input type="text" id="product-name" placeholder="isi no rekeningmu" required>
+
+        <label for="product-name">Nomor email atau telepon yang terdaftar dibank:</label>
+        <input type="text" id="product-name" placeholder="isi email atau telpon" required>
+        <button class="button" onclick="alert('Kode verivikasi anda 1234567!!')">Kirim kode verivikasi anda</button>
+
+        <label for="product-name">Isi kode verivikasi anda disini:</label>
+        <input type="text" id="product-name" placeholder="isi kode veivikasi anda disini" required>
+    </form>
+</div>
+<h2>Rincian Pembayaran</h2>
+
+<table>
+  <tr>
+    <th>Keterangan</th>
+    <th>Jumlah</th>
+  </tr>
+  <tr>
+    <td>Subtotal untuk Produk</td>
+    <td>Rp165.000</td>
+  </tr>
+  <tr>
+    <td>Subtotal Pengiriman</td>
+    <td>Rp10.000</td>
+  </tr>
+  <tr>
+    <td>Biaya Layanan</td>
+    <td>Rp1.000</td>
+  </tr>
+  <tr>
+    <td>Biaya Penanganan</td>
+    <td>Rp2.280</td>
+  </tr>
+  <tr>
+    <td>Total Diskon Pengiriman</td>
+    <td>-Rp10.000</td>
+  </tr>
+  <tr>
+    <td>Voucher Diskon</td>
+    <td>-Rp1.000</td>
+  </tr>
+  <tr>
+    <td><b>Total Pembayaran</b></td>
+    <td><b>Rp167.280</b></td>
+  </tr>
+</table>
+</p>
+<button class="btn"><a href="terimakasi.html">beli sekarang</a></button>
+
+
+
